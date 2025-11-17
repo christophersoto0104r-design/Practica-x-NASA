@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NASA — Exploración y Ciencia</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NASA</div>
+        <div>
+          <h1>NASA — Exploración y Ciencia</h1>
+          <div style="color:var(--muted);font-size:13px">Portal de demostración — proyecto escolar</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Inicio</a>
+        <a href="#galeria">Galería</a>
+        <a href="#codigos">Códigos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="card intro">
+          <h2>Descubre el universo desde aquí</h2>
+          <p>Una página de muestra inspirada en la estética espacial. Contiene galería, secciones informativas y un apartado de códigos donde podrás subir tus imágenes.</p>
+
+          <div class="stats">
+            <div class="stat"><b>27</b><span>Misiones</span></div>
+            <div class="stat"><b>15</b><span>Satélites</span></div>
+            <div class="stat"><b>4</b><span>Telescopios</span></div>
+          </div>
+
+          <div class="controls">
+            <button class="btn primary" id="openGallery">Abrir galería</button>
+            <button class="btn" id="toggleTheme">Modo claro</button>
+          </div>
+        </div>
+
+        <aside class="card side-list">
+          <h4>En destaque</h4>
+          <div>Perseverance · Telescopio James Webb · Artemis</div>
+          <hr>
+          <small>Última actualización: <b id="fecha">—</b></small>
+        </aside>
+      </section>
+
+      <section id="galeria" class="section card">
+        <h3>Galería</h3>
+        <p>Haz clic en cualquier imagen para ampliarla.</p>
+
+        <div class="gallery" id="gallery">
+
+          <!-- 🔽 PON TUS IMÁGENES AQUÍ 🔽 -->
+        <img src="Img NS/img1.avif" alt="Imagen 1">
+        <img src="Img NS/img2.avif" alt="Imagen 2">
+        <img src="Img NS/img3.avif" alt="Imagen 3">
+        <img src="Img NS/img4.avif" alt="Imagen 4">
+        <img src="Img NS/img5.avif" alt="Imagen 5">
+
+        </div>
+      </section>
+
+      <section id="codigos" class="section card">
+        <h3>Códigos</h3>
+        <ul>
+          <li><img src="Img NS/img1.avif" alt=""></li>
+          <li><img src="Img NS/img2.avif" alt=""></li>
+          <li><img src="Img NS/img3.avif" alt=""></li>
+          <li><img src="Img NS/img4.avif" alt=""></li>
+          <li><img src="Img NS/img5.avif" alt=""></li>
+        </ul>
+      </section>
+
+      <section id="contacto" class="section card">
+        <h3>Contacto</h3>
+        <p>Este es un proyecto de demostración.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>© Proyecto demo — NASA style</div>
+      <div>Hecho con ❤️ por ti</div>
+    </footer>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <img id="modalImg" src="">
+      <div id="modalCaption"></div>
+    </div>
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
